@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="kbGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DF8E" />
+      <stop offset="50%" stop-color="#D4A642" />
+      <stop offset="100%" stop-color="#9E721D" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M64 6 L114 23 V66 C114 93 91 112 64 122 C37 112 14 93 14 66 V23 Z"
+    fill="#090F1C"
+    stroke="url(#kbGold)"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <path d="M36 96 C23 76 28 45 51 30 C40 48 39 74 50 93 Z" fill="#D4A642" />
+  <g fill="#FFFFFF">
+    <path d="M51 20 L57 16 L76 42 L70 46 Z" />
+    <circle cx="62" cy="40" r="6.5" />
+    <path d="M56 47 L67 47 L73 53 L68 58 L65 55 L64 69 L53 69 L54 53 Z" />
+    <path d="M53 69 L60 69 L54 88 L46 95 L42 91 L48 84 Z" />
+    <path d="M60 69 L66 69 L72 93 L65 95 L61 81 Z" />
+  </g>
+</svg>
