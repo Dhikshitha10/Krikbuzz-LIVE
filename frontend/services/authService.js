@@ -1,22 +1,16 @@
-const bcrypt = require('bcryptjs');
-const User = require('../models/User');
-const AppError = require('../utils/AppError');
-const { signToken } = require('../utils/jwt');
-const { getDbStatus } = require('../config/db');
+import api from './api';
 
-const BCRYPT_SALT_ROUNDS = 12;
-
-function formatUserResponse(user) {
-  return {
-    id: user.id || user._id.toString(),
-    name: user.name,
-    email: user.email,
-    role: user.role,
-  };
+export async function signupRequest(payload) {
+  const { data } = await api.post('/auth/signup', payload);
+  return data;
 }
 
-function ensureDatabaseConnected() {
-  if (!getDbStatus().connected) {
-    throw new AppError('Database is not connected. Please try again later.', 503);
-  }
+export async function loginRequest(payload) {
+  const { data } = await api.post('/auth/login', payload);
+  return data;
+}
+
+export async function fetchCurrentUser() {
+  const { data } = await api.get('/auth/me');
+  return data;
 }
